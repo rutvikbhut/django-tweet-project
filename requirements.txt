@@ -1,0 +1,15 @@
+# admin username :- rutvik
+# admin password :-ruvik123
+# admin email :-  rutvik@gmail.com
+
+asgiref==3.11.0
+Django==6.0
+django-browser-reload==1.21.0
+django-tailwind==4.4.2
+pillow==12.1.0
+pytailwindcss==0.3.0
+sqlparse==0.5.5
+tzdata==2025.3
+uv==0.9.21
+
+
